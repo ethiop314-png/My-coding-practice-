@@ -6,3 +6,5 @@ elif number<0:
      print (f"{number} is negative number"}
 else:
     print("A number you entered is zero")
+
+# I believe I will success my goal.
