@@ -7,5 +7,5 @@ elif number<0:
 else:
     print("A number you entered is zero")
 
-# I believe I will success my goal.
+#I believe I will success my goal.
 
